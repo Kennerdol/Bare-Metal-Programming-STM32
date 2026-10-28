@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy Project &apos;0_LED_Toggle_Addr&apos;" description="Copy Project &apos;0_LED_Toggle_Addr&apos;" destination="/home/kenny/Desktop/Kennerdol/Embeded Programming/Bare-Metal-Programming-STM32" element="/0_LED_Toggle_Addr" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="1_LED_Toggle_Addr_Struct" stamp="1793188674561"/>
+</session>
