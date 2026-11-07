@@ -1,0 +1,28 @@
+13:47:23 **** Incremental Build of configuration Debug for project 2_GPIO_Output ****
+make -j4 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -DSTM32F446xx -c -I../Inc -I"/home/kenny/Desktop/Kennerdol/Embeded Programming/Bare-Metal-Programming-STM32/2_GPIO_Output/F4_chip_headers/chip_headers/CMSIS/Device/ST/STM32F4xx/Include" -I"/home/kenny/Desktop/Kennerdol/Embeded Programming/Bare-Metal-Programming-STM32/2_GPIO_Output/F4_chip_headers/chip_headers/CMSIS/Include" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "2_GPIO_Output.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/kenny/Desktop/Kennerdol/Embeded Programming/Bare-Metal-Programming-STM32/2_GPIO_Output/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="2_GPIO_Output.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 2_GPIO_Output.elf
+ 
+arm-none-eabi-size  2_GPIO_Output.elf 
+arm-none-eabi-objdump -h -S 2_GPIO_Output.elf  > "2_GPIO_Output.list"
+   text	   data	    bss	    dec	    hex	filename
+    792	      0	   1568	   2360	    938	2_GPIO_Output.elf
+Finished building: default.size.stdout
+ 
+Finished building: 2_GPIO_Output.list
+ 
+13:47:27 **** Incremental Build of configuration Debug for project 2_GPIO_Output ****
+make -j4 all 
+arm-none-eabi-size  2_GPIO_Output.elf 
+   text	   data	    bss	    dec	    hex	filename
+    792	      0	   1568	   2360	    938	2_GPIO_Output.elf
+Finished building: default.size.stdout
+ 
+13:47:58 **** Incremental Build of configuration Debug for project 2_GPIO_Output ****
+make -j4 all 
+arm-none-eabi-size  2_GPIO_Output.elf 
+   text	   data	    bss	    dec	    hex	filename
+    792	      0	   1568	   2360	    938	2_GPIO_Output.elf
+Finished building: default.size.stdout
+ 

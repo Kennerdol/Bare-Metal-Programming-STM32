@@ -1,16 +1,14 @@
 #include <stdint.h>
 
 #define PERIPH_BASE				(0x40000000UL)
-#define AHB1PERIPH_OFFSET		(0x00020000UL)
-#define AHB1PERIPH_BASE	        (PERIPH_BASE + AHB1PERIPH_OFFSET)
+#define AHB1_PERIPH_OFFSET		(0x00020000UL)
+#define AHB1_PERIPH_BASE	        (PERIPH_BASE + AHB1_PERIPH_OFFSET)
 #define GPIOA_OFFSET			(0x0000UL)
 
-#define GPIOA_BASE				(AHB1PERIPH_BASE + GPIOA_OFFSET)
+#define GPIOA_BASE				(AHB1_PERIPH_BASE + GPIOA_OFFSET)
 
 #define RCC_OFFSET				(0x3800UL)
-#define RCC_BASE				(AHB1PERIPH_BASE + RCC_OFFSET)
-
-
+#define RCC_BASE				(AHB1_PERIPH_BASE + RCC_OFFSET)
 
 
 #define  GPIOAEN				(1U<<0) //   0b 0000 0000 0000 0000 0000 0000 0000 0001
@@ -29,7 +27,6 @@ typedef struct
 } RCC_TypeDef;
 
 
-
 typedef struct
 {
 	volatile uint32_t MODER;    /*!< GPIO port mode register,               Address offset: 0x00      */
@@ -37,7 +34,6 @@ typedef struct
 	volatile uint32_t ODR;      /*!< GPIO port output data register,        Address offset: 0x14      */
 
 } GPIO_TypeDef;
-
 
 
 #define RCC		    ((RCC_TypeDef*) RCC_BASE)
@@ -52,7 +48,6 @@ int main(void)
 
 	/*2.Set PA5 as output pin*/
 
-
 	 GPIOA->MODER |= (1U<<10);  // Set bit 10 to 1
 	 GPIOA->MODER &=~(1U<<11); //  Set bit 11 to 0
 
@@ -60,12 +55,9 @@ int main(void)
 	while(1)
 	{
 
-
-
 		GPIOA->ODR^= LED_PIN;
 
-		for(int i=0;i<100000;i++){}
-
+		for(int i=0;i<500000;i++){}
 	}
 }
 
