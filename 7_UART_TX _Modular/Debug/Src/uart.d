@@ -1,0 +1,18 @@
+Src/uart.o: ../Src/uart.c ../Src/uart.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f446xx.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/core_cm4.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/cmsis_version.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/cmsis_compiler.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/cmsis_gcc.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/mpu_armv7.h \
+ /home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+../Src/uart.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Device/ST/STM32F4xx/Include/stm32f446xx.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/core_cm4.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/cmsis_version.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/cmsis_compiler.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/cmsis_gcc.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Include/mpu_armv7.h:
+/home/kenny/Desktop/Programming/Embeded\ Programming/Chip_Headers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h:
