@@ -1,0 +1,10 @@
+08:56:00 **** Incremental Build of configuration Debug for project 5_UART_TX _Driver ****
+make -j4 all 
+arm-none-eabi-size  5_UART_TX\ _Driver.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1000	      0	   1568	   2568	    a08	5_UART_TX _Driver.elf
+Finished building: default.size.stdout
+ 
+
+08:56:00 Build Finished. 0 errors, 0 warnings. (took 137ms)
+

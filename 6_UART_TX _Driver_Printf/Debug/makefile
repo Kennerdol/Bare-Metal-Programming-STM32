@@ -59,8 +59,8 @@ all: main-build
 main-build: 6_UART_TX\ _Driver_Printf.elf secondary-outputs
 
 # Tool invocations
-6_UART_TX\ _Driver_Printf.elf 6_UART_TX\ _Driver_Printf.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Programming/Embeded\ Programming/Bare-Metal-Programming-STM32/6_UART_TX\ _Driver_Printf/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "6_UART_TX _Driver_Printf.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Programming/Embeded Programming/Bare-Metal-Programming-STM32/6_UART_TX _Driver_Printf/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="6_UART_TX _Driver_Printf.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+6_UART_TX\ _Driver_Printf.elf 6_UART_TX\ _Driver_Printf.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/6_UART_TX\ _Driver_Printf/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "6_UART_TX _Driver_Printf.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/6_UART_TX _Driver_Printf/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="6_UART_TX _Driver_Printf.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

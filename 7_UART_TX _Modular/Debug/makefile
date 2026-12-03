@@ -59,8 +59,8 @@ all: main-build
 main-build: 7_UART_TX\ _Modular.elf secondary-outputs
 
 # Tool invocations
-7_UART_TX\ _Modular.elf 7_UART_TX\ _Modular.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Programming/Embeded\ Programming/Bare-Metal-Programming-STM32/7_UART_TX\ _Modular/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "7_UART_TX _Modular.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Programming/Embeded Programming/Bare-Metal-Programming-STM32/7_UART_TX _Modular/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="7_UART_TX _Modular.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+7_UART_TX\ _Modular.elf 7_UART_TX\ _Modular.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/7_UART_TX\ _Modular/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "7_UART_TX _Modular.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/7_UART_TX _Modular/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="7_UART_TX _Modular.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

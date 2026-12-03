@@ -59,8 +59,8 @@ all: main-build
 main-build: 3_GPIO_Ouput_BSRR.elf secondary-outputs
 
 # Tool invocations
-3_GPIO_Ouput_BSRR.elf 3_GPIO_Ouput_BSRR.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Programming/Embeded\ Programming/Bare-Metal-Programming-STM32/3_GPIO_Ouput_BSRR/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "3_GPIO_Ouput_BSRR.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Programming/Embeded Programming/Bare-Metal-Programming-STM32/3_GPIO_Ouput_BSRR/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="3_GPIO_Ouput_BSRR.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+3_GPIO_Ouput_BSRR.elf 3_GPIO_Ouput_BSRR.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/3_GPIO_Ouput_BSRR/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "3_GPIO_Ouput_BSRR.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/3_GPIO_Ouput_BSRR/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="3_GPIO_Ouput_BSRR.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

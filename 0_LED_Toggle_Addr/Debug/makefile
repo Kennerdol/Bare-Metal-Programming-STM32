@@ -59,8 +59,8 @@ all: main-build
 main-build: 0_LED_Toggle_Addr.elf secondary-outputs
 
 # Tool invocations
-0_LED_Toggle_Addr.elf 0_LED_Toggle_Addr.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Kennerdol/Embeded\ Programming/Bare-Metal-Programming-STM32/0_LED_Toggle_Addr/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "0_LED_Toggle_Addr.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Kennerdol/Embeded Programming/Bare-Metal-Programming-STM32/0_LED_Toggle_Addr/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="0_LED_Toggle_Addr.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+0_LED_Toggle_Addr.elf 0_LED_Toggle_Addr.map: $(OBJS) $(USER_OBJS) /home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/0_LED_Toggle_Addr/STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "0_LED_Toggle_Addr.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/kenny/Desktop/Programming/Bare-Metal-Programming-STM32/0_LED_Toggle_Addr/STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="0_LED_Toggle_Addr.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

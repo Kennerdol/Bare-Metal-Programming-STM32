@@ -1,0 +1,10 @@
+09:12:57 **** Incremental Build of configuration Debug for project 9_ADC _Driver ****
+make -j4 all 
+arm-none-eabi-size  9_ADC\ _Driver.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16108	    456	   1904	  18468	   4824	9_ADC _Driver.elf
+Finished building: default.size.stdout
+ 
+
+09:12:57 Build Finished. 0 errors, 0 warnings. (took 142ms)
+

@@ -1,0 +1,10 @@
+08:33:12 **** Incremental Build of configuration Debug for project 3_GPIO_Ouput_BSRR ****
+make -j4 all 
+arm-none-eabi-size  3_GPIO_Ouput_BSRR.elf 
+   text	   data	    bss	    dec	    hex	filename
+    820	      0	   1568	   2388	    954	3_GPIO_Ouput_BSRR.elf
+Finished building: default.size.stdout
+ 
+
+08:33:12 Build Finished. 0 errors, 0 warnings. (took 149ms)
+
