@@ -10,9 +10,9 @@
 
 #include <stdint.h>
 
-void pc0_adc_init(void);
-void start_adc_conversion(void);
-uint32_t adc_read(void);
+void pc0_adc1_init(void);
+void start_adc1_conversion(void);
+uint32_t adc1_read(void);
 void swDelay(void);
 
 
